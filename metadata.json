@@ -1,0 +1,6 @@
+{
+  "name": "Nhân Chứng Lặng",
+  "description": "Khám phá lịch sử nhân loại qua đôi mắt của các loài động vật — để thấy con người đáng sợ đến nhường nào trước những bước ngoặt lớn của thế giới.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

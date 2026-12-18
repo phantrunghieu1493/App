@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Nhân Chứng Lặng</string>
+    <string name="nav_discover">Khám phá</string>
+    <string name="nav_timeline">Dòng thời gian</string>
+    <string name="nav_lens">Góc so sánh</string>
+    <string name="nav_archive">Lưu trữ</string>
+    <string name="hero_badge">TRIỂN LÃM SỐ ĐẶC BIỆT</string>
+    <string name="hero_title">Khi Kẻ Khác\nBiết Nói</string>
+    <string name="hero_subtitle">Mười nhân chứng thầm lặng kể lại những bước ngoặt vĩ đại — và đáng sợ nhất — của loài người.</string>
+    <string name="section_featured">Những Cuộc Gặp Định Mệnh</string>
+    <string name="section_all_witnesses">Hồ Sơ Nhân Chứng</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="timeline_title">Biểu Đồ Nỗi Sợ Sinh Quyển</string>
+    <string name="timeline_subtitle">Mỗi bước tiến công nghệ của nhân loại là một vết nứt sâu hơn trong ký ức muôn loài.</string>
+    <string name="lens_title">Thấu Kính Tri Giác</string>
+    <string name="lens_subtitle">Cùng một sự kiện. Hai thế giới hoàn toàn khác biệt.</string>
+    <string name="lens_human_label">Sách Giáo Khoa Nhân Loại</string>
+    <string name="lens_animal_label">Ký Ức Của Nhân Chứng</string>
+    <string name="archive_title">Hành Trình Chứng Kiến</string>
+    <string name="archive_subtitle">Những hồ sơ bạn đã dừng lại lắng nghe.</string>
+    <string name="archive_empty_bookmarks">Chưa có hồ sơ nào được lưu. Chạm vào biểu tượng dấu trang trong mỗi câu chuyện để cất giữ.</string>
+    <string name="archive_empty_quotes">Chưa có trích dẫn nào được lưu. Chạm vào biểu tượng trích dẫn trong phần đọc để lưu lại.</string>
+    <string name="reader_mode_voice">Tiếng nói loài vật</string>
+    <string name="reader_mode_fact">Dữ liệu lịch sử</string>
+    <string name="reader_mark_read">Đã chứng kiến</string>
+    <string name="reader_mark_unread">Đánh dấu đã đọc</string>
+    <string name="reader_next_witness">Nhân chứng tiếp theo</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_bookmark">Lưu hồ sơ</string>
+    <string name="cd_unbookmark">Bỏ lưu hồ sơ</string>
+    <string name="cd_share">Chia sẻ trích dẫn</string>
+    <string name="cd_save_quote">Lưu trích dẫn</string>
+    <string name="settings_theme">Chủ đề hiển thị</string>
+    <string name="settings_theme_dark">Bảo tàng đêm</string>
+    <string name="settings_theme_light">Giấy lưu trữ</string>
+    <string name="settings_font_size">Cỡ chữ đọc</string>
+</resources>
